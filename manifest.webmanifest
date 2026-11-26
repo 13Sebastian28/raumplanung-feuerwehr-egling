@@ -1,0 +1,25 @@
+{
+  "name": "Raumplanung der Freiwilligen Feuerwehr Egling",
+  "short_name": "FF Egling Räume",
+  "description": "Raumplanung für Saal und Stüberl der Freiwilligen Feuerwehr Egling",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f6f8",
+  "theme_color": "#b32626",
+  "lang": "de-DE",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
